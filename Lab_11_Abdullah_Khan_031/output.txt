@@ -1,0 +1,25 @@
+Model: DecisionTreeClassifier(max_depth=3)
+Training rows: 119 Test rows: 30
+Accuracy: 0.9667
+Precision (macro): 0.9697
+Recall (macro): 0.9667
+F1 (macro): 0.9666
+
+Labels: ['setosa', 'versicolor', 'virginica']
+Confusion matrix:
+ [[10  0  0]
+ [ 0  9  1]
+ [ 0  0 10]]
+
+Classification report:
+               precision    recall  f1-score   support
+
+      setosa       1.00      1.00      1.00        10
+  versicolor       1.00      0.90      0.95        10
+   virginica       0.91      1.00      0.95        10
+
+    accuracy                           0.97        30
+   macro avg       0.97      0.97      0.97        30
+weighted avg       0.97      0.97      0.97        30
+
+Model saved and prediction reload check passed.
