@@ -1,0 +1,27 @@
+
+Query: Where can I get help with registration?
+Tokens: ['where', 'can', 'i', 'get', 'help', 'with', 'registration']
+Service: Registration
+BFS visit order: Helpdesk -> Admin Block -> Library -> Registration
+Route: Helpdesk -> Admin Block -> Registration
+Guidance: Visit Registration for enrollment guidance.
+
+Query: My WiFi password is not working
+Tokens: ['my', 'wifi', 'password', 'is', 'not', 'working']
+Service: IT Support
+BFS visit order: Helpdesk -> Admin Block -> Library -> Registration -> Accounts -> IT Support
+Route: Helpdesk -> Library -> IT Support
+Guidance: Contact IT Support for technical help.
+
+Query: Where do I pay fees?
+Tokens: ['where', 'do', 'i', 'pay', 'fees']
+Service: Accounts
+BFS visit order: Helpdesk -> Admin Block -> Library -> Registration -> Accounts
+Route: Helpdesk -> Admin Block -> Accounts
+Guidance: Ask Accounts about fee payments.
+
+Query: Where is the swimming pool?
+Tokens: ['where', 'is', 'the', 'swimming', 'pool']
+No unique service matched. Please contact the campus helpdesk.
+
+All route and fallback checks passed.
