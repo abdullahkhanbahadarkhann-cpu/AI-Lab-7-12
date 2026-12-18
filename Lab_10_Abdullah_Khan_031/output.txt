@@ -1,0 +1,47 @@
+Shape: (150, 5)
+Columns: ['sepal_length', 'sepal_width', 'petal_length', 'petal_width', 'species']
+
+Data types and non-null counts:
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 150 entries, 0 to 149
+Data columns (total 5 columns):
+ #   Column        Non-Null Count  Dtype  
+---  ------        --------------  -----  
+ 0   sepal_length  150 non-null    float64
+ 1   sepal_width   150 non-null    float64
+ 2   petal_length  150 non-null    float64
+ 3   petal_width   150 non-null    float64
+ 4   species       150 non-null    object 
+dtypes: float64(4), object(1)
+memory usage: 6.0+ KB
+
+Descriptive statistics:
+        sepal_length  sepal_width  petal_length  petal_width
+count        150.00       150.00        150.00       150.00
+mean           5.84         3.06          3.76         1.20
+std            0.83         0.44          1.77         0.76
+min            4.30         2.00          1.00         0.10
+25%            5.10         2.80          1.60         0.30
+50%            5.80         3.00          4.35         1.30
+75%            6.40         3.30          5.10         1.80
+max            7.90         4.40          6.90         2.50
+
+Missing values:
+ sepal_length    0
+sepal_width     0
+petal_length    0
+petal_width     0
+species         0
+Exact duplicate rows: 1
+
+Species counts:
+ species
+setosa        50
+versicolor    50
+virginica     50
+
+Before: 150 After: 149
+Missing values after cleaning: 0
+Duplicates after cleaning: 0
+Saved data/iris_processed.csv
+Saved iris_eda.png
