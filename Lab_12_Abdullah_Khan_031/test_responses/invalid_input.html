@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iris Classifier</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7f3;color:#223b30;font:16px system-ui,sans-serif}
+main{max-width:780px;margin:52px auto;padding:32px;background:white;border:1px solid #dce6df;border-radius:18px;box-shadow:0 14px 40px #304a3510}
+h1{font-size:36px;letter-spacing:-1px;margin:0 0 10px}p{line-height:1.55;color:#52695c}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}label{display:block;font-weight:650}
+input{width:100%;padding:12px;margin-top:8px;border:1px solid #b9c9bd;border-radius:8px;font:inherit}button{grid-column:1/-1;padding:14px;background:#235d43;border:none;border-radius:9px;color:white;font:inherit;font-weight:bold;cursor:pointer}
+.result,.error{margin-top:22px;padding:16px;border-radius:10px;background:#e3f2e8}.error{background:#fbe8e7;color:#8a2929}.meta{font-size:13px;margin-top:24px}
+@media(max-width:600px){main{margin:16px}form{grid-template-columns:1fr}}
+</style></head><body><main><h1>Iris species classifier</h1><p>Enter the flower measurements to estimate its species using the decision tree trained in Lab 11.</p>
+<form method="post" novalidate>
+<label>Sepal length (cm)<input name="sepal_length" value="abc" inputmode="decimal" required></label><label>Sepal width (cm)<input name="sepal_width" value="3" inputmode="decimal" required></label><label>Petal length (cm)<input name="petal_length" value="5.5" inputmode="decimal" required></label><label>Petal width (cm)<input name="petal_width" value="1.8" inputmode="decimal" required></label>
+<button type="submit">Predict species</button></form>
+
+<div class="error" role="alert">Enter four finite, positive measurements in centimeters (at most 20 cm).</div>
+<p class="meta">Abdullah Khan · Roll No. 031 · Artificial Intelligence Lab 12</p>
+</main></body></html>
