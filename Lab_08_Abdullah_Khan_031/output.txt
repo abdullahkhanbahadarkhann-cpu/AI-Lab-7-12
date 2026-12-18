@@ -1,0 +1,26 @@
+Query: I need help with the library
+Tokens: ['i', 'need', 'help', 'with', 'the', 'library']
+Service: Library
+BFS visit order: Helpdesk -> Courtyard -> Library
+Route: Helpdesk -> Library
+Guidance: Visit Library for study resources.
+
+Query: Where is the registration office?
+Tokens: ['where', 'is', 'the', 'registration', 'office']
+Service: Registration Office
+BFS visit order: Helpdesk -> Courtyard -> Library -> Registration Office
+Route: Helpdesk -> Courtyard -> Registration Office
+Guidance: Visit Registration Office for enrollment.
+
+Query: How do I pay my fees?
+Tokens: ['how', 'do', 'i', 'pay', 'my', 'fees']
+Service: Finance Office
+BFS visit order: Helpdesk -> Courtyard -> Library -> Registration Office -> Finance Office
+Route: Helpdesk -> Courtyard -> Finance Office
+Guidance: Visit Finance Office for payment guidance.
+
+Query: Where can I buy a bicycle?
+Tokens: ['where', 'can', 'i', 'buy', 'a', 'bicycle']
+No unique service matched. Please contact the campus helpdesk.
+
+All route and fallback checks passed.

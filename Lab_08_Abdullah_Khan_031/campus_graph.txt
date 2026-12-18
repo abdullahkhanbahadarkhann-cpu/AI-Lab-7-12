@@ -1,0 +1,6 @@
+Helpdesk: Courtyard, Library
+Courtyard: Helpdesk, Registration Office, Finance Office
+Library: Helpdesk, IT Center
+Registration Office: Courtyard
+Finance Office: Courtyard
+IT Center: Library
